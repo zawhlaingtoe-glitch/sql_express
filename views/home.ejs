@@ -1,0 +1,134 @@
+<%- include('partials/header') %>
+
+<div class="hero-section d-flex align-items-center">
+    <div class="container text-center py-5">
+        <div class="hero-badge mb-3">✍️ Welcome to BlogApp</div>
+        <h1 class="hero-title">Stories Worth Reading</h1>
+        <p class="hero-subtitle">Discover ideas, stories, and expertise from writers on any topic.</p>
+        <div class="mt-4 d-flex gap-3 justify-content-center flex-wrap">
+            <a href="/posts" class="btn btn-hero-primary btn-lg px-5">
+                <i class="bi bi-file-text me-2"></i>Browse Posts
+            </a>
+            <a href="/users/register" class="btn btn-hero-outline btn-lg px-5">
+                <i class="bi bi-person-plus me-2"></i>Get Started
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="container py-5">
+    <div class="row g-4 text-center">
+        <div class="col-md-4">
+            <div class="feature-card">
+                <div class="feature-icon">👥</div>
+                <h5>Community</h5>
+                <p class="text-muted">Connect with writers and readers from around the world.</p>
+                <a href="/users" class="btn btn-sm btn-outline-success">View Users</a>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="feature-card">
+                <div class="feature-icon">📝</div>
+                <h5>Share Stories</h5>
+                <p class="text-muted">Write and publish posts with photos and rich content.</p>
+                <a href="/posts/create" class="btn btn-sm btn-outline-success">Create Post</a>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="feature-card">
+                <div class="feature-icon">🔐</div>
+                <h5>Join Today</h5>
+                <p class="text-muted">Create an account and start sharing your ideas instantly.</p>
+                <a href="/users/register" class="btn btn-sm btn-outline-success">Register</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .hero-section {
+        min-height: 70vh;
+        background: linear-gradient(135deg, #1a4a35 0%, #2d7a57 50%, #3d9e70 100%);
+        color: white;
+    }
+
+    .hero-badge {
+        display: inline-block;
+        background: rgba(255,255,255,0.15);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255,255,255,0.25);
+        border-radius: 100px;
+        padding: 6px 20px;
+        font-size: 0.9rem;
+        font-weight: 500;
+    }
+
+    .hero-title {
+        font-size: clamp(2.5rem, 6vw, 4rem);
+        font-weight: 800;
+        letter-spacing: -1.5px;
+        line-height: 1.1;
+        margin-bottom: 1rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.2rem;
+        opacity: 0.85;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .btn-hero-primary {
+        background: #fff;
+        color: #2c5e47;
+        border: none;
+        font-weight: 600;
+        border-radius: 12px;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn-hero-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+        color: #1a4a35;
+    }
+
+    .btn-hero-outline {
+        background: transparent;
+        color: #fff;
+        border: 2px solid rgba(255,255,255,0.6);
+        font-weight: 600;
+        border-radius: 12px;
+        transition: background 0.2s, border-color 0.2s;
+    }
+    .btn-hero-outline:hover {
+        background: rgba(255,255,255,0.15);
+        border-color: #fff;
+        color: #fff;
+    }
+
+    .feature-card {
+        background: #fff;
+        border-radius: 16px;
+        padding: 2rem 1.5rem;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+        transition: transform 0.2s, box-shadow 0.2s;
+        height: 100%;
+    }
+    .feature-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+    }
+
+    .feature-icon {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .feature-card h5 {
+        font-weight: 700;
+        color: #1a4a35;
+    }
+</style>
+
+</body>
+</html>

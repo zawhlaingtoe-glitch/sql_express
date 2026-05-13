@@ -1,0 +1,23 @@
+{
+    "name": "sql-express",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "code0": "nodemon app.js",
+        "start": "nodemon app.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "bcrypt": "^6.0.0",
+        "body-parser": "^2.2.2",
+        "dotenv": "^17.4.1",
+        "ejs": "^5.0.1",
+        "express": "^5.2.1",
+        "helmet": "^8.1.0",
+        "multer": "^2.1.1",
+        "mysql2": "^3.21.1"
+    }
+}
